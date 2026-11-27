@@ -1,0 +1,16 @@
+[
+  {"id":1,"nama":"Router RB951Ui-2HnD","kategori":"Router","merk":"MikroTik","rak":"Rak 1","tahun":2022,"kondisi":"Baik"},
+  {"id":2,"nama":"Router RB4011iGS+","kategori":"Router","merk":"MikroTik","rak":"Rak 1","tahun":2023,"kondisi":"Baik"},
+  {"id":3,"nama":"Router Cisco 2911","kategori":"Router","merk":"Cisco","rak":"Rak 2","tahun":2019,"kondisi":"Perlu Perbaikan"},
+  {"id":4,"nama":"Switch Catalyst 2960","kategori":"Switch","merk":"Cisco","rak":"Rak 2","tahun":2020,"kondisi":"Baik"},
+  {"id":5,"nama":"Switch TL-SG1024D 24 Port","kategori":"Switch","merk":"TP-Link","rak":"Rak 3","tahun":2021,"kondisi":"Baik"},
+  {"id":6,"nama":"Switch Catalyst 3560","kategori":"Switch","merk":"Cisco","rak":"Rak 2","tahun":2017,"kondisi":"Rusak"},
+  {"id":7,"nama":"Access Point cAP ac","kategori":"Access Point","merk":"MikroTik","rak":"Meja 2","tahun":2023,"kondisi":"Baik"},
+  {"id":8,"nama":"Access Point UniFi AC Lite","kategori":"Access Point","merk":"Ubiquiti","rak":"Meja 2","tahun":2021,"kondisi":"Perlu Perbaikan"},
+  {"id":9,"nama":"Kabel UTP Cat6 (Roll 305 m)","kategori":"Kabel & Konektor","merk":"Belden","rak":"Rak 4","tahun":2024,"kondisi":"Baik"},
+  {"id":10,"nama":"Patch Panel 24 Port","kategori":"Kabel & Konektor","merk":"Commscope","rak":"Rak 1","tahun":2021,"kondisi":"Baik"},
+  {"id":11,"nama":"PC Client Lab 01","kategori":"Komputer","merk":"Dell","rak":"Meja 4","tahun":2021,"kondisi":"Baik"},
+  {"id":12,"nama":"Crimping Tool RJ45","kategori":"Tools","merk":"Tekiro","rak":"Meja 3","tahun":2019,"kondisi":"Rusak"},
+  {"id":13,"nama":"LAN Tester","kategori":"Tools","merk":"Tekiro","rak":"Meja 3","tahun":2021,"kondisi":"Baik"},
+  {"id":14,"nama":"UPS 1200 VA","kategori":"Lainnya","merk":"APC","rak":"Rak 5","tahun":2020,"kondisi":"Baik"}
+]
